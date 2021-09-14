@@ -1,1 +1,4 @@
-Welcome to the Teknik-uge wiki!
+Aske Sylvest, Iben Schmidt & Marius Schlichtkrull. Dette er teknik-uge projektets wiki hvor progressioner kan følges.
+
+## Indholdsfortegnelse:
+1. [Klasse Diagram](https://github.com/IbenSchmidt/Teknik-uge/wiki/Klasse-diagram)
