@@ -2,3 +2,8 @@ Aske Sylvest, Iben Schmidt & Marius Schlichtkrull. Dette er teknik-uge projektet
 
 ## Indholdsfortegnelse:
 1. [Klasse Diagram](https://github.com/IbenSchmidt/Teknik-uge/wiki/Klasse-diagram)
+2. [Burn Down Chart](https://github.com/IbenSchmidt/Teknik-uge/wiki/Klasse-diagram)
+
+
+
+
